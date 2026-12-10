@@ -46,6 +46,7 @@ import java.util.Collections;
 import java.util.Comparator;
 import java.util.List;
 import android.util.Range;
+import android.os.Looper;
 
 public class CameraService implements ImageReader.OnImageAvailableListener {
 
@@ -89,6 +90,13 @@ public class CameraService implements ImageReader.OnImageAvailableListener {
         void processImage(Size previewSize, Size rotatedSize, Bitmap rgbBitmap, int rotation);
 
         void stop();
+
+        /**
+         * The camera failed (open error, disconnect, session setup failure) and was closed.
+         *
+         * @param error CameraDevice.StateCallback error code, or a negative value for other failures
+         */
+        void onCameraError(int error);
     }
 
     public CameraService(Context context, CameraCallback callback) {
@@ -155,16 +163,35 @@ public class CameraService implements ImageReader.OnImageAvailableListener {
 
                 @Override
                 public void onDisconnected(CameraDevice camera) {
-                    if (DEBUG) Log.d(TAG, "onDisconnected");
-                    stopBackgroundThread();
+                    Log.w(TAG, "onDisconnected");
+                    failCamera(camera, ERROR_DISCONNECTED);
                 }
 
                 @Override
                 public void onError(CameraDevice camera, int error) {
                     Log.w(TAG, "onError error=" + error);
-                    stopBackgroundThread();
+                    failCamera(camera, error);
                 }
             };
+
+    private static final int ERROR_DISCONNECTED = -1;
+    private static final int ERROR_NO_PREVIEW_SIZE = -2;
+    private static final int ERROR_SESSION_FAILED = -3;
+
+    /**
+     * Closes a failed camera and tells the server. Runs on the camera thread, so it must not stop
+     * that thread (stopBackgroundThread() joined itself there and hung the camera forever).
+     *
+     * @param camera the failed device (may differ from cameraDevice if it was never stored)
+     * @param error the error code passed to {@link CameraCallback#onCameraError(int)}
+     */
+    private void failCamera(CameraDevice camera, int error) {
+        if (camera != null && camera != cameraDevice) {
+            camera.close();
+        }
+        closeCamera();
+        mCallback.onCameraError(error);
+    }
 
     public void startBackgroundThread() {
         if (DEBUG) Log.d(TAG, "startBackgroundThread");
@@ -176,6 +203,12 @@ public class CameraService implements ImageReader.OnImageAvailableListener {
     public void stopBackgroundThread() {
         if (DEBUG) Log.d(TAG, "stopBackgroundThread");
         closeCamera();
+        if (mBackgroundThread == null) return;
+        if (Looper.myLooper() == mBackgroundThread.getLooper()) {
+            // Joining the current thread would block forever.
+            Log.w(TAG, "stopBackgroundThread called on the camera thread, keeping it");
+            return;
+        }
 
         mBackgroundThread.quitSafely();
         try {
@@ -192,7 +225,7 @@ public class CameraService implements ImageReader.OnImageAvailableListener {
         try {
             if (previewSize == null) {
                 Log.e(TAG, "previewSize == null, should not happen, possibly race condition?");
-                stopBackgroundThread();
+                failCamera(cameraDevice, ERROR_NO_PREVIEW_SIZE);
                 return;
             }
 
@@ -245,7 +278,10 @@ public class CameraService implements ImageReader.OnImageAvailableListener {
 
                         @Override
                         public void onConfigureFailed(
-                                @NonNull CameraCaptureSession cameraCaptureSession) {}
+                                @NonNull CameraCaptureSession cameraCaptureSession) {
+                            Log.w(TAG, "onConfigureFailed");
+                            failCamera(cameraDevice, ERROR_SESSION_FAILED);
+                        }
                     },
                     null);
         } catch (CameraAccessException e) {
@@ -342,6 +378,9 @@ public class CameraService implements ImageReader.OnImageAvailableListener {
         if (null != cameraDevice) {
             Log.e(TAG, "camera already open");
             return;
+        }
+        if (mBackgroundHandler == null) {
+            startBackgroundThread();
         }
         // Enable orientation listener
         orientationListener.enable();

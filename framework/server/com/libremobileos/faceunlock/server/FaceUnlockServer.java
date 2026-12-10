@@ -101,6 +101,11 @@ public class FaceUnlockServer {
     private static final int ENROLLED_MODELS = 10;
     private static final int MAX_LEARNED_MODELS = 10;
     private static final float LEARN_MIN_DISTANCE = 0.25f;
+    // Camera open retries per scan (the driver can briefly fail to allocate buffers right after
+    // the previous session closed).
+    private static final int MAX_CAMERA_RETRIES = 2;
+    private static final long CAMERA_RETRY_DELAY_MS = 600;
+    private int mCameraRetries = 0;
 
     private final IBinder mFaceUnlockHalBinder =
             new IFaceHalService.Stub() {
@@ -345,6 +350,7 @@ public class FaceUnlockServer {
                         mAuthenticating = true;
                         mAuthStartMs = SystemClock.elapsedRealtime();
                         mAuthFrames = 0;
+                        mCameraRetries = 0;
                         mWorkHandler.post(
                                 () -> {
                                     mCameraService.openCamera();
@@ -583,6 +589,11 @@ public class FaceUnlockServer {
                 }
 
                 @Override
+                public void onCameraError(int error) {
+                    mWorkHandler.post(() -> handleCameraError(error));
+                }
+
+                @Override
                 public void stop() {
                     // Avoid memory leak.
                     if (lowMemoryMode) {
@@ -616,6 +627,7 @@ public class FaceUnlockServer {
                             e.printStackTrace();
                         }
                     } else {
+                        mAuthenticating = false;
                         try {
                             mCallback.onError(kDeviceId, mUserId, FaceError.TIMEOUT, 0);
                         } catch (RemoteException e) {
@@ -647,6 +659,37 @@ public class FaceUnlockServer {
         faceStorage.register(FACE, models.toArray(new float[0][]), true);
         Log.i(TAG, "learned a face sample (distance " + distance + "), " + models.size()
                 + " samples stored");
+    }
+
+    /**
+     * Handles a camera failure during a scan: reopen the camera after a short delay (at most
+     * MAX_CAMERA_RETRIES times), then end the scan with UNABLE_TO_PROCESS so the next one starts
+     * clean. Runs on the work handler.
+     *
+     * @param error the camera error code (see CameraService.CameraCallback#onCameraError)
+     */
+    private void handleCameraError(int error) {
+        if (!mAuthenticating) return;
+        if (mCameraRetries < MAX_CAMERA_RETRIES) {
+            mCameraRetries++;
+            Log.w(TAG, "camera error " + error + ", reopening (" + mCameraRetries + "/"
+                    + MAX_CAMERA_RETRIES + ")");
+            mWorkHandler.postDelayed(() -> {
+                if (mAuthenticating && !mCameraService.isOpen()) {
+                    mCameraService.openCamera();
+                }
+            }, CAMERA_RETRY_DELAY_MS);
+            return;
+        }
+        Log.e(TAG, "camera error " + error + ", giving up on this scan");
+        isTimerTicking = false;
+        lockOutTimer.cancel();
+        mAuthenticating = false;
+        try {
+            mCallback.onError(kDeviceId, mUserId, FaceError.UNABLE_TO_PROCESS, 0);
+        } catch (RemoteException e) {
+            e.printStackTrace();
+        }
     }
 
     private class FaceHandler extends Handler {
