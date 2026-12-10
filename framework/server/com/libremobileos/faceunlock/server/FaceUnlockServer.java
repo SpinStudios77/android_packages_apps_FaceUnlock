@@ -56,6 +56,9 @@ import java.nio.file.Files;
 import java.nio.file.Paths;
 import java.util.List;
 import java.util.Random;
+import android.os.SystemClock;
+import java.util.ArrayList;
+import java.util.Arrays;
 
 public class FaceUnlockServer {
     public static final boolean DEBUG = false;
@@ -89,6 +92,15 @@ public class FaceUnlockServer {
     private boolean shouldLockPermanent = false;
     // TODO make this configurable?
     private boolean lowMemoryMode = false;
+
+    // Scan statistics for the current authentication, logged when it ends.
+    private long mAuthStartMs = 0;
+    private int mAuthFrames = 0;
+    // Adaptive samples: the enrollment samples are always kept; samples learned from unlocks that
+    // matched only loosely (new light or angle) are added after them, oldest dropped first.
+    private static final int ENROLLED_MODELS = 10;
+    private static final int MAX_LEARNED_MODELS = 10;
+    private static final float LEARN_MIN_DISTANCE = 0.25f;
 
     private final IBinder mFaceUnlockHalBinder =
             new IFaceHalService.Stub() {
@@ -331,6 +343,8 @@ public class FaceUnlockServer {
                             e.printStackTrace();
                         }
                         mAuthenticating = true;
+                        mAuthStartMs = SystemClock.elapsedRealtime();
+                        mAuthFrames = 0;
                         mWorkHandler.post(
                                 () -> {
                                     mCameraService.openCamera();
@@ -464,6 +478,7 @@ public class FaceUnlockServer {
                         return;
                     }
                     mComputingDetection = true;
+                    mAuthFrames++;
                     final List<FaceRecognizer.Face> data = mFaceRecognizer.recognize(rgbBitmap);
 
                     if (data != null && mCallback != null) {
@@ -521,6 +536,13 @@ public class FaceUnlockServer {
                                                 mCallback.onAuthenticated(
                                                         kDeviceId, kFaceId, mUserId, hat);
                                                 mCameraService.closeCamera();
+                                                Log.i(TAG, "recognized after " + mAuthFrames
+                                                        + " frames, "
+                                                        + (SystemClock.elapsedRealtime()
+                                                                - mAuthStartMs)
+                                                        + " ms, distance "
+                                                        + face.getDistance());
+                                                learnFace(face);
                                                 if (DEBUG)
                                                     Log.d(
                                                             TAG,
@@ -575,6 +597,7 @@ public class FaceUnlockServer {
 
                 public void onFinish() {
                     if (DEBUG) Log.d(TAG, "timer finished");
+                    Log.i(TAG, "not recognized after " + mAuthFrames + " frames");
                     isTimerTicking = false;
                     mWorkHandler.post(() -> mCameraService.closeCamera());
                     if (shouldLockPermanent) {
@@ -594,6 +617,30 @@ public class FaceUnlockServer {
                     }
                 }
             };
+
+    /**
+     * Adds the embedding of a successful unlock to the stored face, so later unlocks in similar
+     * light or at similar angles match more easily. Unlocks that matched very closely add nothing
+     * new and are skipped; enrollment samples are never replaced; at most MAX_LEARNED_MODELS learned
+     * samples are kept, the oldest dropped first.
+     *
+     * @param face the recognized face (embedding and distance to the stored samples)
+     */
+    private void learnFace(FaceRecognizer.Face face) {
+        final Float distance = face.getDistance();
+        if (faceStorage == null || distance == null || distance < LEARN_MIN_DISTANCE) return;
+        final float[][] stored = faceStorage.get(FACE);
+        if (stored == null || stored.length == 0) return;
+        final int enrolled = Math.min(ENROLLED_MODELS, stored.length);
+        final List<float[]> models = new ArrayList<>(Arrays.asList(stored));
+        models.add(face.getExtra());
+        while (models.size() > enrolled + MAX_LEARNED_MODELS) {
+            models.remove(enrolled);
+        }
+        faceStorage.register(FACE, models.toArray(new float[0][]), true);
+        Log.i(TAG, "learned a face sample (distance " + distance + "), " + models.size()
+                + " samples stored");
+    }
 
     private class FaceHandler extends Handler {
         public FaceHandler(Looper looper) {

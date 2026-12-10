@@ -45,6 +45,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.List;
+import android.util.Range;
 
 public class CameraService implements ImageReader.OnImageAvailableListener {
 
@@ -223,10 +224,16 @@ public class CameraService implements ImageReader.OnImageAvailableListener {
                                 captureRequestBuilder.set(
                                         CaptureRequest.CONTROL_AF_MODE,
                                         CaptureRequest.CONTROL_AF_MODE_CONTINUOUS_PICTURE);
-                                // Flash is automatically enabled when necessary.
+                                // Auto exposure (the front camera has no flash). Allow the
+                                // lowest frame rate so the sensor can expose longer in dim light.
                                 captureRequestBuilder.set(
                                         CaptureRequest.CONTROL_AE_MODE,
-                                        CaptureRequest.CONTROL_AE_MODE_ON_AUTO_FLASH);
+                                        CaptureRequest.CONTROL_AE_MODE_ON);
+                                if (aeFpsRange != null) {
+                                    captureRequestBuilder.set(
+                                            CaptureRequest.CONTROL_AE_TARGET_FPS_RANGE,
+                                            aeFpsRange);
+                                }
 
                                 // Finally, we start displaying the camera preview.
                                 cameraCaptureSession.setRepeatingRequest(
@@ -307,6 +314,29 @@ public class CameraService implements ImageReader.OnImageAvailableListener {
         }
     }
 
+    /** AE target fps range used for scanning (lowest minimum), or null for the default. */
+    private Range<Integer> aeFpsRange = null;
+
+    /**
+     * Picks the auto-exposure frame rate range that lets the sensor expose longest: the lowest
+     * minimum frame rate among ranges that still reach 15 fps, then the highest maximum.
+     *
+     * @param ranges the camera's CONTROL_AE_AVAILABLE_TARGET_FPS_RANGES (may be null)
+     * @return the chosen range, or null to keep the camera default
+     */
+    private static Range<Integer> pickLowLightFpsRange(Range<Integer>[] ranges) {
+        Range<Integer> best = null;
+        if (ranges == null) return null;
+        for (Range<Integer> r : ranges) {
+            if (r.getUpper() < 15) continue;
+            if (best == null || r.getLower() < best.getLower()
+                    || (r.getLower().equals(best.getLower()) && r.getUpper() > best.getUpper())) {
+                best = r;
+            }
+        }
+        return best;
+    }
+
     public void openCamera() {
         if (DEBUG) Log.d(TAG, "openCamera");
         if (null != cameraDevice) {
@@ -337,6 +367,8 @@ public class CameraService implements ImageReader.OnImageAvailableListener {
                                         CameraCharacteristics.SCALER_STREAM_CONFIGURATION_MAP);
                         sensorOrientation =
                                 characteristics.get(CameraCharacteristics.SENSOR_ORIENTATION);
+                        aeFpsRange = pickLowLightFpsRange(characteristics.get(
+                                CameraCharacteristics.CONTROL_AE_AVAILABLE_TARGET_FPS_RANGES));
 
                         assert map != null;
 
