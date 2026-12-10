@@ -449,8 +449,8 @@ public class FaceUnlockServer {
                                                     secureMode
                                                             ? 1 /* in secure mode we are very strict at distance, need to calm down here */
                                                             : 2, /* minimum model count to track face */
-                                                    false,
-                                                    false,
+                                                    false, /* no NNAPI/GPU */
+                                                    true, /* XNNPACK */
                                                     4);
                                     if (DEBUG) Log.d(TAG, "done creating FaceRecognizer async");
                                 });
@@ -479,7 +479,14 @@ public class FaceUnlockServer {
                     }
                     mComputingDetection = true;
                     mAuthFrames++;
+                    final long frameStart = SystemClock.elapsedRealtime();
                     final List<FaceRecognizer.Face> data = mFaceRecognizer.recognize(rgbBitmap);
+                    if (mAuthFrames <= 5) {
+                        Log.i(TAG, "frame " + mAuthFrames + ": recognize "
+                                + (SystemClock.elapsedRealtime() - frameStart) + " ms, at "
+                                + (SystemClock.elapsedRealtime() - mAuthStartMs) + " ms, faces "
+                                + (data == null ? -1 : data.size()));
+                    }
 
                     if (data != null && mCallback != null) {
                         try {

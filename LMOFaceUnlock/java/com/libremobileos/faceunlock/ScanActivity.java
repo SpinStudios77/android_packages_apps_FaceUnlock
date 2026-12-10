@@ -177,8 +177,8 @@ public class ScanActivity extends CameraActivity {
                         bitmapSize.getWidth(), /* bitmap width */
                         bitmapSize.getHeight(), /* bitmap height */
                         imageOrientation,
-                        false,
-                        false,
+                        false, /* no NNAPI/GPU */
+                        true, /* XNNPACK */
                         4);
     }
 
