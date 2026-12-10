@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Mở khóa bằng khuôn mặt"</string>
+    <string name="face_unlock">"Mở khóa bằng khuôn mặt"</string>
+    <string name="cancel">"Hủy"</string>
+    <string name="scan_face_now">"Quét khuôn mặt của bạn ngay"</string>
+    <string name="cant_find_face">"Không tìm thấy khuôn mặt nào"</string>
+    <string name="found_2_faces">"Đã phát hiện 2 khuôn mặt. Hãy đảm bảo máy ảnh chỉ nhìn thấy một khuôn mặt"</string>
+    <string name="cant_scan_face">"Không thể quét đúng khuôn mặt của bạn. Hãy nhìn thẳng vào máy ảnh và đảm bảo khuôn mặt được chiếu sáng tốt"</string>
+    <string name="accuracy">"Hãy quét khuôn mặt ở nơi có ánh sáng tốt để đạt độ chính xác cao nhất. Quét khuôn mặt từ nhiều góc độ khác nhau sẽ giúp tăng độ chính xác hơn nữa."</string>
+</resources>

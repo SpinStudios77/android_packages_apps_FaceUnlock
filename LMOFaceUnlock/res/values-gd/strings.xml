@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="scan_face_now">"Sganaich d' aodann a-nis"</string>
+    <string name="cant_find_face">"Cha deach aodann a lorg"</string>
+    <string name="found_2_faces">"Mhothaicheadh 2 aodann. Dèan cinnteach nach fhaic an camara ach aon aodann"</string>
+    <string name="cant_scan_face">"Cha b' urrainn dhuinn d' aodann a sganadh mar bu chòir. Coimhead dìreach air a' chamara is dèan cinnteach gu bheil solas math air d' aodann"</string>
+    <string name="accuracy">"Sganaich d' aodann ann an solas math airson a' chruinneis as fheàrr. Ma sganaicheas tu d' aodann o cheàrnan eadar-dhealaichte, bidh e nas cruinne buileach."</string>
+</resources>

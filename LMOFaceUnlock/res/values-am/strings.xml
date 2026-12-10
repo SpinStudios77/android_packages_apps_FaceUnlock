@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"በመልክ መክፈት"</string>
+    <string name="face_unlock">"በመልክ መክፈት"</string>
+    <string name="cancel">"ይቅር"</string>
+    <string name="scan_face_now">"አሁን ፊትዎን ይቃኙ"</string>
+    <string name="cant_find_face">"ምንም ፊት ማግኘት አልተቻለም"</string>
+    <string name="found_2_faces">"2 ፊቶች ተገኝተዋል፤ እባክዎ ለካሜራዎ አንድ ፊት ብቻ እንዲታይ ያድርጉ"</string>
+    <string name="cant_scan_face">"ፊትዎን በትክክል መቃኘት አልተቻለም። በቀጥታ ወደ ካሜራው ይመልከቱ እና ፊትዎ በደንብ መብራቱን ያረጋግጡ"</string>
+    <string name="accuracy">"ፊትዎን በጥሩ ብርሃን ውስጥ ይቃኙ። ይህ ከፍተኛ ትክክለኛነትን ያረጋግጣል። ፊትዎን በተለያዩ አቅጣጫዎች ከቃኙ ትክክለኛነቱ ይጨምራል።"</string>
+</resources>

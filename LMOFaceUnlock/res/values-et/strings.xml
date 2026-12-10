@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Näoga avamine"</string>
+    <string name="face_unlock">"Näoga avamine"</string>
+    <string name="cancel">"Tühista"</string>
+    <string name="scan_face_now">"Skannige nüüd oma nägu"</string>
+    <string name="cant_find_face">"Ühtegi nägu ei leitud"</string>
+    <string name="found_2_faces">"Tuvastati 2 nägu. Veenduge, et kaamera näeb ainult ühte nägu"</string>
+    <string name="cant_scan_face">"Teie nägu ei õnnestunud korralikult skannida. Vaadake otse kaamerasse ja veenduge, et nägu on hästi valgustatud"</string>
+    <string name="accuracy">"Skannige oma nägu heas valguses. See tagab suurima täpsuse. Kui skannite nägu eri nurkade alt, on täpsus veelgi suurem."</string>
+</resources>

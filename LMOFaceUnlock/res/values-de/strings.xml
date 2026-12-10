@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Entsperren per Gesichtserkennung"</string>
+    <string name="face_unlock">"Entsperren per Gesichtserkennung"</string>
+    <string name="cancel">"Abbrechen"</string>
+    <string name="scan_face_now">"Scanne jetzt dein Gesicht"</string>
+    <string name="cant_find_face">"Kein Gesicht gefunden"</string>
+    <string name="found_2_faces">"2 Gesichter erkannt. Achte darauf, dass nur ein Gesicht für die Kamera sichtbar ist"</string>
+    <string name="cant_scan_face">"Dein Gesicht konnte nicht richtig gescannt werden. Schau direkt in die Kamera und achte darauf, dass dein Gesicht gut beleuchtet ist"</string>
+    <string name="accuracy">"Scanne dein Gesicht bei guten Lichtverhältnissen. So wird die höchste Genauigkeit erreicht. Wenn du dein Gesicht aus verschiedenen Winkeln scannst, wird es noch genauer."</string>
+</resources>

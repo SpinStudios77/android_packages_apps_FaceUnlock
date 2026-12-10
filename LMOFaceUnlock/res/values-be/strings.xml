@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Распазнаванне твару"</string>
+    <string name="face_unlock">"Распазнаванне твару"</string>
+    <string name="cancel">"Скасаваць"</string>
+    <string name="scan_face_now">"Адскануйце твар зараз"</string>
+    <string name="cant_find_face">"Не ўдалося знайсці твар"</string>
+    <string name="found_2_faces">"Выяўлена 2 твары. Пакіньце ў кадры толькі адзін твар"</string>
+    <string name="cant_scan_face">"Не ўдалося адсканаваць твар. Глядзіце проста ў камеру і пераканайцеся, што твар добра асветлены"</string>
+    <string name="accuracy">"Скануйце твар пры добрым асвятленні. Гэта забяспечвае максімальную дакладнасць. Калі адсканаваць твар з розных ракурсаў, дакладнасць будзе яшчэ вышэйшай."</string>
+</resources>

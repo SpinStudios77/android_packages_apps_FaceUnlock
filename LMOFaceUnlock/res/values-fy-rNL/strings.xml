@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="scan_face_now">"Scan no jo gesicht"</string>
+    <string name="cant_find_face">"Gjin gesicht fûn"</string>
+    <string name="found_2_faces">"2 gesichten fûn. Soargje derfoar dat de kamera mar ien gesicht sjocht"</string>
+    <string name="cant_scan_face">"Jo gesicht koe net goed scand wurde. Sjoch rjocht yn de kamera en soargje derfoar dat jo gesicht goed ferljochte is"</string>
+    <string name="accuracy">"Scan jo gesicht by goed ljocht foar de grutste krektens. As jo jo gesicht út ferskillende hoeken scanne, wurdt it noch krekter."</string>
+</resources>

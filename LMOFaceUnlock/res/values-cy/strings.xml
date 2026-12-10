@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="scan_face_now">"Sganiwch eich wyneb nawr"</string>
+    <string name="cant_find_face">"Methu dod o hyd i wyneb"</string>
+    <string name="found_2_faces">"Canfuwyd 2 wyneb. Gwnewch yn siŵr mai dim ond un wyneb sydd i'w weld gan y camera"</string>
+    <string name="cant_scan_face">"Methu sganio'ch wyneb yn iawn. Edrychwch yn syth i'r camera a gwnewch yn siŵr bod digon o olau ar eich wyneb"</string>
+    <string name="accuracy">"Sganiwch eich wyneb mewn golau da i gael y cywirdeb mwyaf. Bydd sganio'ch wyneb o wahanol onglau yn ei wneud yn fwy cywir byth."</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"การปลดล็อกด้วยใบหน้า"</string>
+    <string name="face_unlock">"การปลดล็อกด้วยใบหน้า"</string>
+    <string name="cancel">"ยกเลิก"</string>
+    <string name="scan_face_now">"สแกนใบหน้าของคุณตอนนี้"</string>
+    <string name="cant_find_face">"ไม่พบใบหน้า"</string>
+    <string name="found_2_faces">"ตรวจพบ 2 ใบหน้า โปรดตรวจสอบว่ากล้องมองเห็นใบหน้าเพียงใบหน้าเดียว"</string>
+    <string name="cant_scan_face">"สแกนใบหน้าของคุณได้ไม่สมบูรณ์ โปรดมองตรงไปที่กล้องและตรวจสอบว่าใบหน้าของคุณมีแสงสว่างเพียงพอ"</string>
+    <string name="accuracy">"สแกนใบหน้าในที่ที่มีแสงสว่างเพียงพอเพื่อความแม่นยำสูงสุด การสแกนใบหน้าจากหลายมุมจะช่วยเพิ่มความแม่นยำมากขึ้นอีก"</string>
+</resources>

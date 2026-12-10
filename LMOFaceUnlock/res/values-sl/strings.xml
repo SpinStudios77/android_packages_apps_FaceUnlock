@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Odklepanje z obrazom"</string>
+    <string name="face_unlock">"Odklepanje z obrazom"</string>
+    <string name="cancel">"Prekliči"</string>
+    <string name="scan_face_now">"Zdaj optično preberite obraz"</string>
+    <string name="cant_find_face">"Obraza ni bilo mogoče najti"</string>
+    <string name="found_2_faces">"Zaznana sta 2 obraza. Poskrbite, da kamera vidi samo en obraz"</string>
+    <string name="cant_scan_face">"Obraza ni bilo mogoče pravilno optično prebrati. Glejte naravnost v kamero in poskrbite, da je obraz dobro osvetljen"</string>
+    <string name="accuracy">"Obraz optično preberite pri dobri osvetlitvi. Tako zagotovite največjo natančnost. Če obraz preberete iz različnih kotov, bo natančnost še večja."</string>
+</resources>

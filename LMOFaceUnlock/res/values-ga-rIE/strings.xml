@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="scan_face_now">"Scan d'aghaidh anois"</string>
+    <string name="cant_find_face">"Níor aimsíodh aon aghaidh"</string>
+    <string name="found_2_faces">"Braitheadh 2 aghaidh. Cinntigh nach bhfeiceann an ceamara ach aghaidh amháin"</string>
+    <string name="cant_scan_face">"Níorbh fhéidir d'aghaidh a scanadh i gceart. Féach díreach isteach sa cheamara agus cinntigh go bhfuil solas maith ar d'aghaidh"</string>
+    <string name="accuracy">"Scan d'aghaidh i solas maith chun an cruinneas is fearr a fháil. Má scannaíonn tú d'aghaidh ó uillinneacha éagsúla, beidh sé níos cruinne fós."</string>
+</resources>

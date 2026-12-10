@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"ಫೇಸ್ ಅನ್‌ಲಾಕ್"</string>
+    <string name="face_unlock">"ಫೇಸ್ ಅನ್‌ಲಾಕ್"</string>
+    <string name="cancel">"ರದ್ದುಮಾಡಿ"</string>
+    <string name="scan_face_now">"ಈಗ ನಿಮ್ಮ ಮುಖವನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ"</string>
+    <string name="cant_find_face">"ಯಾವುದೇ ಮುಖ ಕಂಡುಬಂದಿಲ್ಲ"</string>
+    <string name="found_2_faces">"2 ಮುಖಗಳು ಪತ್ತೆಯಾಗಿವೆ, ಕ್ಯಾಮರಾಗೆ ಒಂದೇ ಮುಖ ಕಾಣುವಂತೆ ನೋಡಿಕೊಳ್ಳಿ"</string>
+    <string name="cant_scan_face">"ನಿಮ್ಮ ಮುಖವನ್ನು ಸರಿಯಾಗಿ ಸ್ಕ್ಯಾನ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನೇರವಾಗಿ ಕ್ಯಾಮರಾವನ್ನು ನೋಡಿ ಮತ್ತು ನಿಮ್ಮ ಮುಖದ ಮೇಲೆ ಸಾಕಷ್ಟು ಬೆಳಕು ಇದೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ"</string>
+    <string name="accuracy">"ಉತ್ತಮ ಬೆಳಕಿನಲ್ಲಿ ನಿಮ್ಮ ಮುಖವನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ. ಇದು ಗರಿಷ್ಠ ನಿಖರತೆಯನ್ನು ಖಚಿತಪಡಿಸುತ್ತದೆ. ವಿಭಿನ್ನ ಕೋನಗಳಿಂದ ಮುಖವನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿದರೆ ನಿಖರತೆ ಇನ್ನಷ್ಟು ಹೆಚ್ಚುತ್ತದೆ."</string>
+</resources>

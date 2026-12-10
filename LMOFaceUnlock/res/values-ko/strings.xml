@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"얼굴 인식 잠금 해제"</string>
+    <string name="face_unlock">"얼굴 인식 잠금 해제"</string>
+    <string name="cancel">"취소"</string>
+    <string name="scan_face_now">"지금 얼굴을 스캔하세요"</string>
+    <string name="cant_find_face">"얼굴을 찾을 수 없습니다"</string>
+    <string name="found_2_faces">"얼굴이 2개 감지되었습니다. 카메라에 얼굴이 하나만 보이도록 하세요"</string>
+    <string name="cant_scan_face">"얼굴을 제대로 스캔할 수 없습니다. 카메라를 정면으로 바라보고 얼굴이 밝게 비치는지 확인하세요"</string>
+    <string name="accuracy">"밝은 곳에서 얼굴을 스캔하세요. 정확도를 최대로 높일 수 있습니다. 여러 각도에서 얼굴을 스캔하면 정확도가 더욱 높아집니다."</string>
+</resources>

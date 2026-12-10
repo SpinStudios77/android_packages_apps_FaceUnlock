@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Фейс-контроль"</string>
+    <string name="face_unlock">"Фейс-контроль"</string>
+    <string name="cancel">"Скасувати"</string>
+    <string name="scan_face_now">"Відскануйте обличчя зараз"</string>
+    <string name="cant_find_face">"Обличчя не знайдено"</string>
+    <string name="found_2_faces">"Виявлено 2 обличчя. Залиште в кадрі лише одне обличчя"</string>
+    <string name="cant_scan_face">"Не вдалося правильно відсканувати обличчя. Дивіться прямо в камеру й переконайтеся, що обличчя добре освітлене"</string>
+    <string name="accuracy">"Скануйте обличчя за доброго освітлення. Це забезпечує максимальну точність. Якщо відсканувати обличчя з різних ракурсів, точність буде ще вищою."</string>
+</resources>

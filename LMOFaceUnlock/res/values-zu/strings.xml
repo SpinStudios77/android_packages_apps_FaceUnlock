@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Ukuvula ngobuso"</string>
+    <string name="face_unlock">"Ukuvula ngobuso"</string>
+    <string name="cancel">"Khansela"</string>
+    <string name="scan_face_now">"Skena ubuso bakho manje"</string>
+    <string name="cant_find_face">"Akutholakalanga buso"</string>
+    <string name="found_2_faces">"Kutholwe ubuso obu-2. Qinisekisa ukuthi ikhamera ibona ubuso obubodwa kuphela"</string>
+    <string name="cant_scan_face">"Ayikwazanga ukuskena ubuso bakho kahle. Bheka ngqo kukhamera futhi uqinisekise ukuthi ubuso bakho bunokukhanya okwanele"</string>
+    <string name="accuracy">"Skena ubuso bakho lapho kunokukhanya okuhle. Lokhu kuqinisekisa ukunemba okuphezulu. Uma uskena ubuso bakho uvela ezinhlangothini ezahlukene, ukunemba kuzokhuphuka nakakhulu."</string>
+</resources>

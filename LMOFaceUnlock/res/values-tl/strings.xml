@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Pag-unlock Gamit ang Mukha"</string>
+    <string name="face_unlock">"Pag-unlock Gamit ang Mukha"</string>
+    <string name="cancel">"Kanselahin"</string>
+    <string name="scan_face_now">"I-scan ang iyong mukha ngayon"</string>
+    <string name="cant_find_face">"Walang nakitang mukha"</string>
+    <string name="found_2_faces">"May 2 mukhang na-detect. Tiyaking isang mukha lang ang nakikita ng camera"</string>
+    <string name="cant_scan_face">"Hindi ma-scan nang maayos ang iyong mukha. Tumingin nang diretso sa camera at tiyaking maliwanag ang iyong mukha"</string>
+    <string name="accuracy">"I-scan ang iyong mukha sa lugar na may magandang liwanag para sa pinakamataas na katumpakan. Mas tataas pa ang katumpakan kung ii-scan mo ang iyong mukha mula sa iba't ibang anggulo."</string>
+</resources>

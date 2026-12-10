@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="scan_face_now">"Skann andletet ditt no"</string>
+    <string name="cant_find_face">"Fann ikkje noko andlet"</string>
+    <string name="found_2_faces">"2 andlet er registrerte. Sørg for at kameraet berre ser eitt andlet"</string>
+    <string name="cant_scan_face">"Klarte ikkje å skanne andletet ditt skikkeleg. Sjå rett inn i kameraet, og sørg for at andletet ditt er godt opplyst"</string>
+    <string name="accuracy">"Skann andletet i godt lys. Det gjev best mogleg nøyaktigheit. Viss du skannar andletet frå ulike vinklar, blir nøyaktigheita endå betre."</string>
+</resources>

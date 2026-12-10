@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Aurpegi bidez desblokeatzea"</string>
+    <string name="face_unlock">"Aurpegi bidez desblokeatzea"</string>
+    <string name="cancel">"Utzi"</string>
+    <string name="scan_face_now">"Eskaneatu aurpegia orain"</string>
+    <string name="cant_find_face">"Ez da aurkitu aurpegirik"</string>
+    <string name="found_2_faces">"2 aurpegi hauteman dira. Ziurtatu kamerak aurpegi bakarra ikusten duela"</string>
+    <string name="cant_scan_face">"Ezin izan da aurpegia behar bezala eskaneatu. Begiratu zuzenean kamerari eta ziurtatu aurpegia ondo argiztatuta dagoela"</string>
+    <string name="accuracy">"Eskaneatu aurpegia argi onarekin. Horrela, ahalik eta zehaztasun handiena lortzen da. Aurpegia angelu desberdinetatik eskaneatzen baduzu, are zehatzagoa izango da."</string>
+</resources>

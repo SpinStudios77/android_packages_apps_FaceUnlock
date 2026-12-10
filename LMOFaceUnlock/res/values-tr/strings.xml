@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Yüz Tanıma Kilidi"</string>
+    <string name="face_unlock">"Yüz Tanıma Kilidi"</string>
+    <string name="cancel">"İptal"</string>
+    <string name="scan_face_now">"Şimdi yüzünüzü tarayın"</string>
+    <string name="cant_find_face">"Yüz bulunamadı"</string>
+    <string name="found_2_faces">"2 yüz algılandı. Kameranın yalnızca bir yüz gördüğünden emin olun"</string>
+    <string name="cant_scan_face">"Yüzünüz düzgün taranamadı. Doğrudan kameraya bakın ve yüzünüzün iyi aydınlatıldığından emin olun"</string>
+    <string name="accuracy">"Yüzünüzü iyi ışıkta tarayın. Bu, en yüksek doğruluğu sağlar. Yüzünüzü farklı açılardan tararsanız doğruluk daha da artar."</string>
+</resources>

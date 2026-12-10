@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"פתיחה בזיהוי פנים"</string>
+    <string name="face_unlock">"פתיחה בזיהוי פנים"</string>
+    <string name="cancel">"ביטול"</string>
+    <string name="scan_face_now">"סורקים עכשיו את הפנים"</string>
+    <string name="cant_find_face">"לא נמצאו פנים"</string>
+    <string name="found_2_faces">"זוהו 2 פרצופים. צריך לוודא שהמצלמה רואה רק פנים אחדות"</string>
+    <string name="cant_scan_face">"לא ניתן היה לסרוק את הפנים כראוי. יש להסתכל ישירות למצלמה ולוודא שהפנים מוארות היטב"</string>
+    <string name="accuracy">"כדאי לסרוק את הפנים בתאורה טובה כדי להשיג דיוק מרבי. סריקת הפנים מזוויות שונות משפרת את הדיוק עוד יותר."</string>
+</resources>

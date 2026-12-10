@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Ontgrendelen via gezichtsherkenning"</string>
+    <string name="face_unlock">"Ontgrendelen via gezichtsherkenning"</string>
+    <string name="cancel">"Annuleren"</string>
+    <string name="scan_face_now">"Scan nu je gezicht"</string>
+    <string name="cant_find_face">"Geen gezicht gevonden"</string>
+    <string name="found_2_faces">"2 gezichten gedetecteerd. Zorg dat de camera maar één gezicht ziet"</string>
+    <string name="cant_scan_face">"Je gezicht kan niet goed worden gescand. Kijk recht in de camera en zorg dat je gezicht goed verlicht is"</string>
+    <string name="accuracy">"Scan je gezicht bij goed licht. Zo krijg je de grootste nauwkeurigheid. Als je je gezicht vanuit verschillende hoeken scant, wordt het nog nauwkeuriger."</string>
+</resources>

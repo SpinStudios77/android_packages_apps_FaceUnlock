@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Deblocare facială"</string>
+    <string name="face_unlock">"Deblocare facială"</string>
+    <string name="cancel">"Anulează"</string>
+    <string name="scan_face_now">"Scanați-vă fața acum"</string>
+    <string name="cant_find_face">"Nu s-a găsit nicio față"</string>
+    <string name="found_2_faces">"S-au detectat 2 fețe. Asigurați-vă că doar o față este vizibilă pentru cameră"</string>
+    <string name="cant_scan_face">"Fața nu a putut fi scanată corect. Priviți direct spre cameră și asigurați-vă că fața este bine luminată"</string>
+    <string name="accuracy">"Scanați-vă fața într-un loc bine luminat. Astfel se obține precizia maximă. Dacă vă scanați fața din unghiuri diferite, precizia va fi și mai mare."</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Odomknutie tvárou"</string>
+    <string name="face_unlock">"Odomknutie tvárou"</string>
+    <string name="cancel">"Zrušiť"</string>
+    <string name="scan_face_now">"Teraz naskenujte tvár"</string>
+    <string name="cant_find_face">"Nenašla sa žiadna tvár"</string>
+    <string name="found_2_faces">"Boli rozpoznané 2 tváre. Uistite sa, že fotoaparát vidí iba jednu tvár"</string>
+    <string name="cant_scan_face">"Tvár sa nepodarilo správne naskenovať. Pozerajte sa priamo do fotoaparátu a uistite sa, že tvár je dobre osvetlená"</string>
+    <string name="accuracy">"Tvár skenujte pri dobrom osvetlení. Zaistíte tak maximálnu presnosť. Ak tvár naskenujete z rôznych uhlov, presnosť bude ešte vyššia."</string>
+</resources>

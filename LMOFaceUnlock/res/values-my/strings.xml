@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"မျက်နှာပြ လော့ခ်ဖွင့်ခြင်း"</string>
+    <string name="face_unlock">"မျက်နှာပြ လော့ခ်ဖွင့်ခြင်း"</string>
+    <string name="cancel">"မလုပ်တော့"</string>
+    <string name="scan_face_now">"သင့်မျက်နှာကို ယခု စကင်ဖတ်ပါ"</string>
+    <string name="cant_find_face">"မျက်နှာ ရှာမတွေ့ပါ"</string>
+    <string name="found_2_faces">"မျက်နှာ ၂ ခု တွေ့ရှိသည်။ ကင်မရာတွင် မျက်နှာတစ်ခုသာ မြင်ရကြောင်း သေချာပါစေ"</string>
+    <string name="cant_scan_face">"သင့်မျက်နှာကို ကောင်းစွာ စကင်ဖတ်၍ မရပါ။ ကင်မရာကို တည့်တည့်ကြည့်ပြီး သင့်မျက်နှာတွင် အလင်းရောင် လုံလောက်ကြောင်း သေချာပါစေ"</string>
+    <string name="accuracy">"သင့်မျက်နှာကို အလင်းရောင်ကောင်းသောနေရာတွင် စကင်ဖတ်ပါ။ ၎င်းက အမြင့်ဆုံး တိကျမှုကို သေချာစေသည်။ မျက်နှာကို ထောင့်အမျိုးမျိုးမှ စကင်ဖတ်ပါက တိကျမှု ပိုမြင့်လာမည်။"</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Buka Kunci Wajah"</string>
+    <string name="face_unlock">"Buka Kunci Wajah"</string>
+    <string name="cancel">"Batal"</string>
+    <string name="scan_face_now">"Imbas wajah anda sekarang"</string>
+    <string name="cant_find_face">"Tiada wajah ditemui"</string>
+    <string name="found_2_faces">"2 wajah dikesan. Pastikan hanya satu wajah yang kelihatan pada kamera"</string>
+    <string name="cant_scan_face">"Tidak dapat mengimbas wajah anda dengan betul. Lihat terus ke kamera dan pastikan wajah anda diterangi dengan baik"</string>
+    <string name="accuracy">"Imbas wajah anda dalam pencahayaan yang baik. Ini memastikan ketepatan maksimum. Jika anda mengimbas wajah dari sudut yang berbeza, ketepatan akan meningkat lagi."</string>
+</resources>

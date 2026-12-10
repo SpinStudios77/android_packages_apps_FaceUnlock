@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"முகம் காட்டித் திறத்தல்"</string>
+    <string name="face_unlock">"முகம் காட்டித் திறத்தல்"</string>
+    <string name="cancel">"ரத்துசெய்"</string>
+    <string name="scan_face_now">"இப்போது உங்கள் முகத்தை ஸ்கேன் செய்யவும்"</string>
+    <string name="cant_find_face">"முகம் எதுவும் கண்டறியப்படவில்லை"</string>
+    <string name="found_2_faces">"2 முகங்கள் கண்டறியப்பட்டன. கேமராவில் ஒரு முகம் மட்டுமே தெரிவதை உறுதிசெய்யவும்"</string>
+    <string name="cant_scan_face">"உங்கள் முகத்தைச் சரியாக ஸ்கேன் செய்ய முடியவில்லை. கேமராவை நேராகப் பார்த்து, உங்கள் முகத்தில் போதுமான வெளிச்சம் இருப்பதை உறுதிசெய்யவும்"</string>
+    <string name="accuracy">"நல்ல வெளிச்சத்தில் உங்கள் முகத்தை ஸ்கேன் செய்யவும். இது அதிகபட்சத் துல்லியத்தை உறுதிசெய்யும். வெவ்வேறு கோணங்களில் முகத்தை ஸ்கேன் செய்தால் துல்லியம் இன்னும் அதிகரிக்கும்."</string>
+</resources>

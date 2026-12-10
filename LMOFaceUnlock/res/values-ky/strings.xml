@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Жүзүнөн таанып ачуу"</string>
+    <string name="face_unlock">"Жүзүнөн таанып ачуу"</string>
+    <string name="cancel">"Жокко чыгаруу"</string>
+    <string name="scan_face_now">"Азыр жүзүңүздү сканерлеңиз"</string>
+    <string name="cant_find_face">"Эч бир жүз табылган жок"</string>
+    <string name="found_2_faces">"2 жүз аныкталды. Камерага бир гана жүз көрүнүп турушу керек"</string>
+    <string name="cant_scan_face">"Жүзүңүз туура сканерленген жок. Камерага түз карап, жүзүңүз жакшы жарыктандырылганын текшериңиз"</string>
+    <string name="accuracy">"Жүзүңүздү жакшы жарыкта сканерлеңиз. Бул эң жогорку тактыкты камсыз кылат. Жүзүңүздү ар кандай бурчтан сканерлесеңиз, тактык дагы да жогорулайт."</string>
+</resources>

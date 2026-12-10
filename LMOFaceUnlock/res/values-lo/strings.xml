@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"ປົດລັອກດ້ວຍໜ້າ"</string>
+    <string name="face_unlock">"ປົດລັອກດ້ວຍໜ້າ"</string>
+    <string name="cancel">"ຍົກເລີກ"</string>
+    <string name="scan_face_now">"ສະແກນໃບໜ້າຂອງທ່ານດຽວນີ້"</string>
+    <string name="cant_find_face">"ບໍ່ພົບໃບໜ້າໃດໆ"</string>
+    <string name="found_2_faces">"ກວດພົບ 2 ໃບໜ້າ. ກະລຸນາໃຫ້ກ້ອງເຫັນພຽງໃບໜ້າດຽວ"</string>
+    <string name="cant_scan_face">"ບໍ່ສາມາດສະແກນໃບໜ້າຂອງທ່ານໄດ້ຢ່າງຖືກຕ້ອງ. ກະລຸນາເບິ່ງກ້ອງໂດຍກົງ ແລະ ກວດສອບໃຫ້ແນ່ໃຈວ່າໃບໜ້າຂອງທ່ານມີແສງສະຫວ່າງພຽງພໍ"</string>
+    <string name="accuracy">"ສະແກນໃບໜ້າຂອງທ່ານໃນບ່ອນທີ່ມີແສງສະຫວ່າງດີ. ນີ້ຈະຊ່ວຍໃຫ້ມີຄວາມແມ່ນຍຳສູງສຸດ. ຫາກທ່ານສະແກນໃບໜ້າຈາກຫຼາຍມຸມ, ຄວາມແມ່ນຍຳຈະສູງຂຶ້ນອີກ."</string>
+</resources>

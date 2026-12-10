@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Atrakinimas pagal veidą"</string>
+    <string name="face_unlock">"Atrakinimas pagal veidą"</string>
+    <string name="cancel">"Atšaukti"</string>
+    <string name="scan_face_now">"Dabar nuskaitykite veidą"</string>
+    <string name="cant_find_face">"Veido rasti nepavyko"</string>
+    <string name="found_2_faces">"Aptikti 2 veidai. Įsitikinkite, kad kamera mato tik vieną veidą"</string>
+    <string name="cant_scan_face">"Nepavyko tinkamai nuskaityti veido. Žiūrėkite tiesiai į fotoaparatą ir įsitikinkite, kad veidas gerai apšviestas"</string>
+    <string name="accuracy">"Nuskaitykite veidą esant geram apšvietimui. Taip užtikrinamas didžiausias tikslumas. Nuskaitę veidą skirtingais kampais, tikslumą dar padidinsite."</string>
+</resources>

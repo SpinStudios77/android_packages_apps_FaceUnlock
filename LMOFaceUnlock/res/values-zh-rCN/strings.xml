@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"人脸解锁"</string>
+    <string name="face_unlock">"人脸解锁"</string>
+    <string name="cancel">"取消"</string>
+    <string name="scan_face_now">"立即扫描您的面孔"</string>
+    <string name="cant_find_face">"未找到面孔"</string>
+    <string name="found_2_faces">"检测到 2 张面孔，请确保相机中只有一张面孔"</string>
+    <string name="cant_scan_face">"无法正确扫描您的面孔。请直视相机，并确保面部光线充足"</string>
+    <string name="accuracy">"请在光线充足的环境下扫描面孔，以获得最高的准确度。从不同角度扫描面孔可进一步提高准确度。"</string>
+</resources>

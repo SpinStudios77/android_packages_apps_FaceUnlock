@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Ξεκλείδωμα με το πρόσωπο"</string>
+    <string name="face_unlock">"Ξεκλείδωμα με το πρόσωπο"</string>
+    <string name="cancel">"Ακύρωση"</string>
+    <string name="scan_face_now">"Σαρώστε το πρόσωπό σας τώρα"</string>
+    <string name="cant_find_face">"Δεν βρέθηκε κανένα πρόσωπο"</string>
+    <string name="found_2_faces">"Εντοπίστηκαν 2 πρόσωπα. Βεβαιωθείτε ότι η κάμερα βλέπει μόνο ένα πρόσωπο"</string>
+    <string name="cant_scan_face">"Δεν ήταν δυνατή η σωστή σάρωση του προσώπου σας. Κοιτάξτε απευθείας την κάμερα και βεβαιωθείτε ότι το πρόσωπό σας φωτίζεται καλά"</string>
+    <string name="accuracy">"Σαρώστε το πρόσωπό σας με καλό φωτισμό. Έτσι εξασφαλίζεται η μέγιστη ακρίβεια. Αν σαρώσετε το πρόσωπό σας από διαφορετικές γωνίες, η ακρίβεια θα είναι ακόμη μεγαλύτερη."</string>
+</resources>

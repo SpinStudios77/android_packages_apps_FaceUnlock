@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Ansigtsoplåsning"</string>
+    <string name="face_unlock">"Ansigtsoplåsning"</string>
+    <string name="cancel">"Annuller"</string>
+    <string name="scan_face_now">"Scan dit ansigt nu"</string>
+    <string name="cant_find_face">"Der blev ikke fundet noget ansigt"</string>
+    <string name="found_2_faces">"Der blev registreret 2 ansigter. Sørg for, at kameraet kun kan se ét ansigt"</string>
+    <string name="cant_scan_face">"Dit ansigt kunne ikke scannes korrekt. Kig direkte ind i kameraet, og sørg for, at dit ansigt er godt oplyst"</string>
+    <string name="accuracy">"Scan dit ansigt i god belysning. Det giver den største nøjagtighed. Hvis du scanner dit ansigt fra forskellige vinkler, bliver det endnu mere nøjagtigt."</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Царайгаар түгжээ тайлах"</string>
+    <string name="face_unlock">"Царайгаар түгжээ тайлах"</string>
+    <string name="cancel">"Цуцлах"</string>
+    <string name="scan_face_now">"Нүүрээ одоо скан хийнэ үү"</string>
+    <string name="cant_find_face">"Нүүр олдсонгүй"</string>
+    <string name="found_2_faces">"2 нүүр илэрлээ. Камерт зөвхөн нэг нүүр харагдаж байгаа эсэхийг шалгана уу"</string>
+    <string name="cant_scan_face">"Таны нүүрийг зөв скан хийж чадсангүй. Камер руу шууд харж, нүүр тань сайн гэрэлтэй байгаа эсэхийг шалгана уу"</string>
+    <string name="accuracy">"Нүүрээ сайн гэрэлтүүлэгтэй орчинд скан хийнэ үү. Энэ нь хамгийн өндөр нарийвчлалыг хангана. Нүүрээ өөр өөр өнцгөөс скан хийвэл нарийвчлал улам нэмэгдэнэ."</string>
+</resources>

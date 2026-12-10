@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Arcalapú feloldás"</string>
+    <string name="face_unlock">"Arcalapú feloldás"</string>
+    <string name="cancel">"Mégse"</string>
+    <string name="scan_face_now">"Most szkennelje be az arcát"</string>
+    <string name="cant_find_face">"Nem található arc"</string>
+    <string name="found_2_faces">"2 arc észlelhető. Ügyeljen arra, hogy a kamera csak egy arcot lásson"</string>
+    <string name="cant_scan_face">"Nem sikerült megfelelően beszkennelni az arcát. Nézzen egyenesen a kamerába, és gondoskodjon róla, hogy az arca jól meg legyen világítva"</string>
+    <string name="accuracy">"Jó fényviszonyok mellett szkennelje be az arcát. Ez biztosítja a legnagyobb pontosságot. Ha különböző szögekből szkenneli be az arcát, a pontosság tovább nő."</string>
+</resources>

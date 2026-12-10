@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Отклучување со лик"</string>
+    <string name="face_unlock">"Отклучување со лик"</string>
+    <string name="cancel">"Откажи"</string>
+    <string name="scan_face_now">"Скенирајте го лицето сега"</string>
+    <string name="cant_find_face">"Не е пронајдено лице"</string>
+    <string name="found_2_faces">"Откриени се 2 лица. Камерата треба да гледа само едно лице"</string>
+    <string name="cant_scan_face">"Лицето не може да се скенира правилно. Гледајте право во камерата и проверете дали лицето е добро осветлено"</string>
+    <string name="accuracy">"Скенирајте го лицето при добро осветлување. Тоа обезбедува максимална прецизност. Ако го скенирате лицето од различни агли, прецизноста ќе биде уште поголема."</string>
+</resources>

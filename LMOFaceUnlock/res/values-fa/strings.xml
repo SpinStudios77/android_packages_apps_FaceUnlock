@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"قفل‌گشایی با چهره"</string>
+    <string name="face_unlock">"قفل‌گشایی با چهره"</string>
+    <string name="cancel">"لغو"</string>
+    <string name="scan_face_now">"اکنون چهره‌تان را اسکن کنید"</string>
+    <string name="cant_find_face">"هیچ چهره‌ای پیدا نشد"</string>
+    <string name="found_2_faces">"۲ چهره شناسایی شد. مطمئن شوید فقط یک چهره در دید دوربین باشد"</string>
+    <string name="cant_scan_face">"چهره‌تان به‌درستی اسکن نشد. مستقیم به دوربین نگاه کنید و مطمئن شوید چهره‌تان به‌خوبی روشن است"</string>
+    <string name="accuracy">"چهره‌تان را در نور خوب اسکن کنید. این کار بیشترین دقت را تضمین می‌کند. اگر چهره‌تان را از زاویه‌های مختلف اسکن کنید، دقت باز هم بیشتر می‌شود."</string>
+</resources>

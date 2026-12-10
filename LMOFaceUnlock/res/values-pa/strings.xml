@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"ਫ਼ੇਸ ਅਣਲਾਕ"</string>
+    <string name="face_unlock">"ਫ਼ੇਸ ਅਣਲਾਕ"</string>
+    <string name="cancel">"ਰੱਦ ਕਰੋ"</string>
+    <string name="scan_face_now">"ਹੁਣ ਆਪਣਾ ਚਿਹਰਾ ਸਕੈਨ ਕਰੋ"</string>
+    <string name="cant_find_face">"ਕੋਈ ਚਿਹਰਾ ਨਹੀਂ ਮਿਲਿਆ"</string>
+    <string name="found_2_faces">"2 ਚਿਹਰਿਆਂ ਦਾ ਪਤਾ ਲੱਗਾ, ਕਿਰਪਾ ਕਰਕੇ ਪੱਕਾ ਕਰੋ ਕਿ ਕੈਮਰੇ ਨੂੰ ਸਿਰਫ਼ ਇੱਕ ਚਿਹਰਾ ਦਿਸੇ"</string>
+    <string name="cant_scan_face">"ਤੁਹਾਡਾ ਚਿਹਰਾ ਠੀਕ ਤਰ੍ਹਾਂ ਸਕੈਨ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਸਿੱਧਾ ਕੈਮਰੇ ਵੱਲ ਦੇਖੋ ਅਤੇ ਪੱਕਾ ਕਰੋ ਕਿ ਤੁਹਾਡੇ ਚਿਹਰੇ 'ਤੇ ਚੰਗੀ ਰੋਸ਼ਨੀ ਹੈ"</string>
+    <string name="accuracy">"ਚੰਗੀ ਰੋਸ਼ਨੀ ਵਿੱਚ ਆਪਣਾ ਚਿਹਰਾ ਸਕੈਨ ਕਰੋ। ਇਸ ਨਾਲ ਵੱਧ ਤੋਂ ਵੱਧ ਸਟੀਕਤਾ ਮਿਲਦੀ ਹੈ। ਵੱਖ-ਵੱਖ ਕੋਣਾਂ ਤੋਂ ਚਿਹਰਾ ਸਕੈਨ ਕਰਨ ਨਾਲ ਸਟੀਕਤਾ ਹੋਰ ਵਧ ਜਾਂਦੀ ਹੈ।"</string>
+</resources>

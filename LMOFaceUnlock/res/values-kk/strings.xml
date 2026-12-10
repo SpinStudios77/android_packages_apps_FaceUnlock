@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Бет тану"</string>
+    <string name="face_unlock">"Бет тану"</string>
+    <string name="cancel">"Бас тарту"</string>
+    <string name="scan_face_now">"Бетіңізді қазір сканерлеңіз"</string>
+    <string name="cant_find_face">"Ешқандай бет табылмады"</string>
+    <string name="found_2_faces">"2 бет анықталды. Камераға тек бір бет көрінетініне көз жеткізіңіз"</string>
+    <string name="cant_scan_face">"Бетіңізді дұрыс сканерлеу мүмкін болмады. Камераға тіке қарап, бетіңіздің жақсы жарықтандырылғанына көз жеткізіңіз"</string>
+    <string name="accuracy">"Бетіңізді жақсы жарықта сканерлеңіз. Бұл ең жоғары дәлдікті қамтамасыз етеді. Бетіңізді әртүрлі бұрыштан сканерлесеңіз, дәлдік одан әрі артады."</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Face Unlock" and "Cancel" are Android's own translations (Settings,
+     framework); the other texts were translated for this port. -->
+<resources>
+    <string name="app_name">"Üz ilə kiliddən çıxarma"</string>
+    <string name="face_unlock">"Üz ilə kiliddən çıxarma"</string>
+    <string name="cancel">"Ləğv edin"</string>
+    <string name="scan_face_now">"İndi üzünüzü skan edin"</string>
+    <string name="cant_find_face">"Heç bir üz tapılmadı"</string>
+    <string name="found_2_faces">"2 üz aşkarlandı, kameraya yalnız bir üz görünsün"</string>
+    <string name="cant_scan_face">"Üzünüz düzgün skan edilmədi. Birbaşa kameraya baxın və üzünüzün yaxşı işıqlandığından əmin olun"</string>
+    <string name="accuracy">"Üzünüzü yaxşı işıqda skan edin. Bu, maksimum dəqiqliyi təmin edir. Üzünüzü müxtəlif bucaqlardan skan etsəniz, dəqiqlik daha da artar."</string>
+</resources>
