@@ -444,14 +444,16 @@ public class CameraService implements ImageReader.OnImageAvailableListener {
     public void closeCamera() {
         if (DEBUG) Log.d(TAG, "closeCamera");
         previewSize = null;
-        if (null != previewReader) {
-            previewReader.close();
-            previewReader = null;
-        }
+        // Close the camera before the ImageReader it streams into, so the HAL never sees its
+        // output surface disappear mid-stream.
         if (null != cameraDevice) {
             cameraDevice.close();
             cameraDevice = null;
             mBackgroundHandler.post(() -> mCallback.stop());
+        }
+        if (null != previewReader) {
+            previewReader.close();
+            previewReader = null;
         }
         // sets postInferenceCallback to null and frees reference to image
         readyForNextImage();
