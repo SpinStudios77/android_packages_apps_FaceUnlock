@@ -441,23 +441,31 @@ public class FaceUnlockServer {
                                                 TAG,
                                                 "creating FaceRecognizer, secureMode="
                                                         + secureMode);
-                                    mFaceRecognizer =
-                                            FaceRecognizer.create(
-                                                    mContext,
-                                                    faceStorage, /* face data storage */
-                                                    0.6f, /* minimum confidence to consider object as face */
-                                                    bitmapSize.getWidth(), /* bitmap width */
-                                                    bitmapSize.getHeight(), /* bitmap height */
-                                                    rotation,
-                                                    secureMode
-                                                            ? 0.5f
-                                                            : 0.7f, /* maximum distance (to saved face model, not from camera) to track face */
-                                                    secureMode
-                                                            ? 1 /* in secure mode we are very strict at distance, need to calm down here */
-                                                            : 2, /* minimum model count to track face */
-                                                    false, /* no NNAPI/GPU */
-                                                    true, /* XNNPACK */
-                                                    4);
+                                    try {
+                                        mFaceRecognizer =
+                                                FaceRecognizer.create(
+                                                        mContext,
+                                                        faceStorage, /* face data storage */
+                                                        0.6f, /* minimum confidence to consider object as face */
+                                                        bitmapSize.getWidth(), /* bitmap width */
+                                                        bitmapSize.getHeight(), /* bitmap height */
+                                                        rotation,
+                                                        secureMode
+                                                                ? 0.5f
+                                                                : 0.7f, /* maximum distance (to saved face model, not from camera) to track face */
+                                                        secureMode
+                                                                ? 1 /* in secure mode we are very strict at distance, need to calm down here */
+                                                                : 2, /* minimum model count to track face */
+                                                        false, /* no NNAPI/GPU */
+                                                        true, /* XNNPACK */
+                                                        4);
+                                    } catch (Throwable t) {
+                                        // Never let face unlock take system_server down.
+                                        Log.e(TAG, "could not create the face recognizer", t);
+                                        mFaceRecognizer = null;
+                                        abortScan("recognizer creation failed");
+                                        return;
+                                    }
                                     if (DEBUG) Log.d(TAG, "done creating FaceRecognizer async");
                                 });
                         if (!lowMemoryMode) {
@@ -486,7 +494,17 @@ public class FaceUnlockServer {
                     mComputingDetection = true;
                     mAuthFrames++;
                     final long frameStart = SystemClock.elapsedRealtime();
-                    final List<FaceRecognizer.Face> data = mFaceRecognizer.recognize(rgbBitmap);
+                    final List<FaceRecognizer.Face> data;
+                    try {
+                        data = mFaceRecognizer.recognize(rgbBitmap);
+                    } catch (Throwable t) {
+                        // Never let face unlock take system_server down.
+                        Log.e(TAG, "face recognition failed", t);
+                        mComputingDetection = false;
+                        mCameraService.readyForNextImage();
+                        mWorkHandler.post(() -> abortScan("recognition failed"));
+                        return;
+                    }
                     if (mAuthFrames <= 5) {
                         Log.i(TAG, "frame " + mAuthFrames + ": recognize "
                                 + (SystemClock.elapsedRealtime() - frameStart) + " ms, at "
@@ -682,9 +700,22 @@ public class FaceUnlockServer {
             return;
         }
         Log.e(TAG, "camera error " + error + ", giving up on this scan");
+        abortScan("camera error " + error);
+    }
+
+    /**
+     * Ends the current scan after a failure: stops the timer, closes the camera and reports
+     * UNABLE_TO_PROCESS, so the next scan starts clean. Runs on the work handler.
+     *
+     * @param reason short description for the log
+     */
+    private void abortScan(String reason) {
+        if (!mAuthenticating) return;
+        Log.w(TAG, "aborting scan: " + reason);
         isTimerTicking = false;
         lockOutTimer.cancel();
         mAuthenticating = false;
+        mCameraService.closeCamera();
         try {
             mCallback.onError(kDeviceId, mUserId, FaceError.UNABLE_TO_PROCESS, 0);
         } catch (RemoteException e) {
