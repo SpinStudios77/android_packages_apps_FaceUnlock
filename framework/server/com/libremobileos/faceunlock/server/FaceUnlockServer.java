@@ -626,9 +626,10 @@ public class FaceUnlockServer {
 
     /**
      * How long one face scan may run before it ends with FaceError.TIMEOUT (camera closed).
-     * Was 30 s: an unrecognised face kept the front camera scanning for half a minute.
+     * Was 30 s: an unrecognised face kept the front camera scanning for half a minute. 5 s
+     * proved too short in use, 10 s leaves time to face the phone.
      */
-    private static final long AUTH_TIMEOUT_MS = 5000;
+    private static final long AUTH_TIMEOUT_MS = 10000;
 
     final CountDownTimer lockOutTimer =
             new CountDownTimer(AUTH_TIMEOUT_MS, 1000) {
